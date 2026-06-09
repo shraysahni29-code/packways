@@ -1,10 +1,11 @@
+import { SERVICE_IMAGES } from "./service-images";
+
 export const SERVICE_DETAILS = {
   "packaging-solutions": {
     slug: "packaging-solutions",
     title: "Packaging Solutions",
     icon: "Box",
-    image:
-      "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=1200&q=80",
+    image: SERVICE_IMAGES["packaging-solutions"],
     tagline: "Custom packaging built to protect, present, and perform",
     description:
       "From corrugated shipping boxes to premium retail packaging, we deliver end-to-end packaging solutions that safeguard your products and elevate your brand.",
@@ -25,8 +26,7 @@ export const SERVICE_DETAILS = {
     slug: "offset-printing-solutions",
     title: "Offset Printing Solutions",
     icon: "Printer",
-    image:
-      "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&q=80",
+    image: SERVICE_IMAGES["offset-printing-solutions"],
     tagline: "Crisp, high-volume offset printing for commercial applications",
     description:
       "Our offset printing capabilities deliver exceptional colour accuracy and fine detail for large print runs across packaging, brochures, and labels.",
@@ -47,8 +47,7 @@ export const SERVICE_DETAILS = {
     slug: "creative-designing-solutions",
     title: "Creative Designing Solutions",
     icon: "Palette",
-    image:
-      "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=1200&q=80",
+    image: SERVICE_IMAGES["creative-designing-solutions"],
     tagline: "Packaging design that captures attention and tells your story",
     description:
       "Our creative design team transforms your brand vision into compelling packaging artwork and production-ready structural designs.",
@@ -69,8 +68,7 @@ export const SERVICE_DETAILS = {
     slug: "digital-printing-solutions",
     title: "Digital Printing Solutions",
     icon: "ScanLine",
-    image:
-      "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&q=80",
+    image: SERVICE_IMAGES["digital-printing-solutions"],
     tagline: "Flexible digital printing for short runs and rapid turnaround",
     description:
       "High-quality digital printing without traditional press setup time — ideal for prototypes, seasonal packaging, and on-demand print.",
@@ -91,8 +89,7 @@ export const SERVICE_DETAILS = {
     slug: "air-freight",
     title: "Air Freight",
     icon: "Plane",
-    image:
-      "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1200&q=80",
+    image: SERVICE_IMAGES["air-freight"],
     tagline: "Express global air cargo with priority handling",
     description:
       "Time-critical shipments delivered worldwide with dedicated cargo space, temperature-controlled options, and end-to-end visibility.",
@@ -113,8 +110,7 @@ export const SERVICE_DETAILS = {
     slug: "ocean-freight",
     title: "Ocean Freight",
     icon: "Ship",
-    image:
-      "https://images.unsplash.com/photo-1494412574643-65219a0ad811?w=1200&q=80",
+    image: SERVICE_IMAGES["ocean-freight"],
     tagline: "Cost-effective sea freight across major trade lanes",
     description:
       "Full container load (FCL) and less-than-container load (LCL) options across all major shipping routes with competitive rates.",
@@ -135,8 +131,7 @@ export const SERVICE_DETAILS = {
     slug: "road-transportation",
     title: "Road Transportation",
     icon: "Truck",
-    image:
-      "https://images.unsplash.com/photo-1601584111127-372ecc9a5ab7?w=1200&q=80",
+    image: SERVICE_IMAGES["road-transportation"],
     tagline: "GPS-tracked overland logistics nationwide",
     description:
       "Reliable overland delivery connecting warehouses, ports, and distribution centres with GPS-enabled fleet tracking.",
@@ -157,8 +152,7 @@ export const SERVICE_DETAILS = {
     slug: "warehousing",
     title: "Warehousing",
     icon: "Warehouse",
-    image:
-      "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&q=80",
+    image: SERVICE_IMAGES.warehousing,
     tagline: "Secure storage and fulfillment at scale",
     description:
       "Strategically located warehousing with WMS integration, pick-pack-ship capabilities, and real-time inventory visibility.",
@@ -179,8 +173,7 @@ export const SERVICE_DETAILS = {
     slug: "customs-clearance",
     title: "Customs Clearance",
     icon: "FileCheck",
-    image:
-      "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&q=80",
+    image: SERVICE_IMAGES["customs-clearance"],
     tagline: "Expert brokerage for smooth border crossings",
     description:
       "Licensed customs brokers handle documentation, duty calculations, compliance checks, and clearance procedures.",
@@ -201,8 +194,7 @@ export const SERVICE_DETAILS = {
     slug: "last-mile-delivery",
     title: "Last-Mile Delivery",
     icon: "PackageCheck",
-    image:
-      "https://images.unsplash.com/photo-1566576721346-d4a3b4b8a977?w=1200&q=80",
+    image: SERVICE_IMAGES["last-mile-delivery"],
     tagline: "Fast final-mile delivery to your customers",
     description:
       "Optimized last-mile delivery with flexible windows, real-time notifications, proof of delivery, and returns management.",
@@ -223,8 +215,7 @@ export const SERVICE_DETAILS = {
     slug: "rail-freight",
     title: "Rail Freight",
     icon: "TrainFront",
-    image:
-      "https://images.unsplash.com/photo-1519005022367-8d817b355d71?w=1200&q=80",
+    image: SERVICE_IMAGES["rail-freight"],
     tagline: "Economical bulk cargo via India's rail network",
     description:
       "Cost-efficient movement of bulk and containerised cargo across long distances with reliable rail schedules and intermodal connections.",
@@ -245,8 +236,7 @@ export const SERVICE_DETAILS = {
     slug: "cold-chain-logistics",
     title: "Cold Chain Logistics",
     icon: "Snowflake",
-    image:
-      "https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=1200&q=80",
+    image: SERVICE_IMAGES["cold-chain-logistics"],
     tagline: "Temperature-controlled transport end to end",
     description:
       "Unbroken cold chain for pharmaceuticals, vaccines, fresh produce, and perishables with continuous temperature monitoring.",
@@ -267,8 +257,7 @@ export const SERVICE_DETAILS = {
     slug: "express-courier",
     title: "Express Courier",
     icon: "Zap",
-    image:
-      "https://images.unsplash.com/photo-1566576721346-d4a3b4b8a977?w=1200&q=80",
+    image: SERVICE_IMAGES["express-courier"],
     tagline: "Same-day and next-day parcel delivery",
     description:
       "Time-definite courier services for documents, samples, and parcels with real-time tracking and proof of delivery.",
@@ -289,8 +278,7 @@ export const SERVICE_DETAILS = {
     slug: "freight-forwarding",
     title: "Freight Forwarding",
     icon: "Globe",
-    image:
-      "https://images.unsplash.com/photo-1494412574643-65219a0ad811?w=1200&q=80",
+    image: SERVICE_IMAGES["freight-forwarding"],
     tagline: "Multi-modal shipment coordination worldwide",
     description:
       "Single point of contact for coordinating air, sea, road, and rail shipments across international trade routes.",
@@ -311,8 +299,7 @@ export const SERVICE_DETAILS = {
     slug: "project-cargo",
     title: "Project Cargo",
     icon: "Container",
-    image:
-      "https://images.unsplash.com/photo-1586528116493-6b9738396f26?w=1200&q=80",
+    image: SERVICE_IMAGES["project-cargo"],
     tagline: "Oversized and heavy-lift specialist handling",
     description:
       "Engineered logistics for industrial equipment, power plant components, and oversized cargo requiring specialised rigging and routing.",
@@ -333,8 +320,7 @@ export const SERVICE_DETAILS = {
     slug: "reverse-logistics",
     title: "Reverse Logistics",
     icon: "RotateCcw",
-    image:
-      "https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=1200&q=80",
+    image: SERVICE_IMAGES["reverse-logistics"],
     tagline: "Returns, refurbishment, and recycling flows",
     description:
       "Manage product returns, warranty repairs, refurbishment, and disposal with streamlined processes that protect your brand and margins.",

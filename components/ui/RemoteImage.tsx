@@ -1,11 +1,11 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import { Package } from "lucide-react";
 
 const DEFAULT_FALLBACK =
-  "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&q=80";
+  "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&q=80&auto=format";
 
 interface RemoteImageProps {
   src: string;
@@ -24,8 +24,16 @@ export default function RemoteImage({
   priority = false,
   fallback = DEFAULT_FALLBACK,
 }: RemoteImageProps) {
-  const [imgSrc, setImgSrc] = useState(src);
+  const candidates = [src, fallback, DEFAULT_FALLBACK].filter(
+    (url, index, list) => url && list.indexOf(url) === index
+  );
+  const [candidateIndex, setCandidateIndex] = useState(0);
   const [failed, setFailed] = useState(false);
+
+  useEffect(() => {
+    setCandidateIndex(0);
+    setFailed(false);
+  }, [src, fallback]);
 
   if (failed) {
     return (
@@ -35,6 +43,8 @@ export default function RemoteImage({
       </div>
     );
   }
+
+  const imgSrc = candidates[candidateIndex] ?? DEFAULT_FALLBACK;
 
   return (
     <Image
@@ -46,8 +56,8 @@ export default function RemoteImage({
       className={className}
       priority={priority}
       onError={() => {
-        if (imgSrc !== fallback) {
-          setImgSrc(fallback);
+        if (candidateIndex < candidates.length - 1) {
+          setCandidateIndex((index) => index + 1);
         } else {
           setFailed(true);
         }
